@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Runtime artefacts (regenerable)
+output/
+inbox/.processed/
+outbox/
+
+# Excel temp/lock files
+~$*.xlsx
+.~lock.*
+
+# Local secrets
+.env
+.env.local
